@@ -1,0 +1,86 @@
+# Compiled binaries
+*.o
+*.out
+*.exe
+*.dSYM/
+nbody
+mpi/nbody
+mpi/*.o
+mpi/*.out
+
+# Output files
+output*.txt
+*.txt
+!input/*.txt
+!mpi/README.md
+
+# MPI artifacts
+core
+core.*
+
+# Next.js
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# Dependencies
+node_modules/
+bun.lockb
+package-lock.json
+yarn.lock
+
+# Environment
+.env
+.env.local
+.env*.local
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Build artifacts
+dist/
+build/
+*.log
+
+# Editor directories
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# Testing
+test-output/
+*.test
+coverage/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Large external libraries (keep source, not compiled)
+utils/mpich-*/lib/
+utils/valgrind-*/lib/
+utils/glfw-*/build/
+
+# Deprecated folders
+web-test/
+reference/
+
+# Archive files
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
