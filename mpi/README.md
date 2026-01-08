@@ -30,6 +30,14 @@ make clean
 mpirun -n <processes> ./nbody -i <input> -o <output> -s <steps> -t <theta> -d <dt>
 ```
 
+## Web Demo
+
+For the interactive demo, see:
+
+```
+https://lab.montek.dev/experiments/12.barnes-hut
+```
+
 ## Input Format
 
 ```
@@ -49,25 +57,19 @@ mpirun -n <processes> ./nbody -i <input> -o <output> -s <steps> -t <theta> -d <d
 
 Bodies that leave the domain `[0, 4] × [0, 4]` are marked with `mass = -1` and omitted from the active count.
 
-## How it Works
-
-- Each rank builds the same quadtree from the full body list.
-- Ranks compute forces for disjoint body ranges.
-- Forces are reduced to rank 0, which integrates positions and broadcasts updated bodies.
-
 ## File Map
 
 - `nbody.c` - simulation and MPI runtime
 - `Makefile` - build targets
-
-## Help
-
-```bash
-./nbody --help
-```
 
 ## Defaults
 
 - **G** = 0.0001
 - **rlimit** = 0.03
 - **Domain** = `[0, 4] × [0, 4]`
+
+## Help
+
+```bash
+./nbody --help
+```

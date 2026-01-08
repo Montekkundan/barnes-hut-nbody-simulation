@@ -6,13 +6,11 @@ O(n log n) Barnes–Hut gravitational simulation with an MPI backend and an inte
 
 ### Web Demo
 
-```bash
-cd web
-bun install
-bun dev
-```
+View the live demo here:
 
-Open http://localhost:3000
+```
+https://lab.montek.dev/experiments/12.barnes-hut
+```
 
 ### MPI Version
 
@@ -30,7 +28,6 @@ mpirun -n 4 ./nbody -i ../input/nb-100.txt -o output.txt -s 100 -t 0.5 -d 0.005
 
 ## Project Layout
 
-- `web/` - Next.js + TypeScript interactive demo (pure JS/TS Barnes–Hut)
 - `mpi/` - C + MPI Barnes–Hut implementation
 - `input/` - Sample input files
 - `BLOG.md` - Full write-up and implementation notes
@@ -47,12 +44,12 @@ mpirun -n 4 ./nbody -i ../input/nb-100.txt -o output.txt -s 100 -t 0.5 -d 0.005
 ## Docs
 
 - `BLOG.md`
-- `web/README.md`
 - `mpi/README.md`
+- `input/README.md`
 
 ## FAQ
 
-**Why separate MPI (C) and Web (TS) implementations?**  
+**Why separate MPI (C) and Web implementations?**  
 The MPI version is built for scale and benchmarking; the web demo is built for interactivity and teaching. They share the same algorithmic ideas but target different environments.
 
 ## License
